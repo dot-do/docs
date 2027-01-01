@@ -1,5 +1,15 @@
 views:
   - type: table
     name: Table
+    order:
+      - file.name
+      - file.backlinks
+      - file.ctime
+      - file.embeds
   - type: cards
     name: View
+    order:
+      - file.name
+      - file.ctime
+  - type: list
+    name: View 2
